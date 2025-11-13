@@ -1,0 +1,4 @@
+Frontend-------	Streamlit, HTML/CSS
+Backend------  	Python
+Database-----	MySQL
+Libraries----	pandas, plotly, fpdf, mysql-connector-python
